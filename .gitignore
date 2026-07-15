@@ -1,0 +1,15 @@
+# Gradle / build output
+.gradle/
+build/
+
+# Android build artifacts
+*.apk
+*.ap_
+*.aab
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local config & secrets (must never be committed)
+local.properties
